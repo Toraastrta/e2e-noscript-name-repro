@@ -1,0 +1,12 @@
+{
+  "name": "e2e-noscript-name-repro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "e2e run"
+  },
+  "devDependencies": {
+    "@e2e-dev/web": "0.17.0",
+    "e2e": "0.25.0"
+  }
+}
